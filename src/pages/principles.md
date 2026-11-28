@@ -49,7 +49,7 @@ Maintenance only means something if you own the thing being maintained. Organisa
 
 ## In practice, today
 
-These principles shape our consulting work now, long before any robot arrives. In practice that means documented, standard, repairable systems; open formats for data; and making sure the people who rely on a system can understand what it is doing.
+These principles shape our engineering work now, long before any robot arrives. In practice that means documented, standard, repairable systems; open formats for data; and making sure the people who rely on a system can understand what it is doing.
 
 ## Who "we" are
 

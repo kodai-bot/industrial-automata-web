@@ -1,10 +1,10 @@
 // Site-wide details. Change them here once; every page reads from this file.
 export const SITE = {
   name: 'Industrial Automata',
-  tagline: 'Independent technical advice. Building toward robotics for archaeology.',
+  tagline: 'Research and engineering in material motion: archaeology, signals and repairable robots.',
   description:
-    'Industrial Automata is an Irish systems consultancy developing maintainable, interoperable technology, with archaeological robotics as its long-term research direction.',
-  email: 'industrialautomata@proton.me',
+    'Industrial Automata is an Irish research and engineering company. It studies the past as signals of material in motion and builds the software and repairable machines to read them.',
+  email: 'dylan@industrial-automata.com',
   github: 'https://github.com/kodai-bot',
   orcid: 'https://orcid.org/0009-0002-1230-4477',
   // ICP ledger account identifier for payments (NNS account "IA_Account"). Checksum verified 2026-10-07.
@@ -15,11 +15,11 @@ export const SITE = {
 };
 
 export const NAV = [
-  { href: '/about/', label: 'About' },
-  { href: '/consulting/', label: 'Consulting' },
-  { href: '/heritage/', label: 'Heritage' },
-  { href: '/principles/', label: 'Principles' },
   { href: '/research/', label: 'Research' },
+  { href: '/projects/', label: 'Projects' },
+  { href: '/principles/', label: 'Principles' },
   { href: '/notes/', label: 'Notes' },
+  { href: '/work/', label: 'Work with us' },
+  { href: '/about/', label: 'About' },
   { href: '/contact/', label: 'Contact' },
 ];

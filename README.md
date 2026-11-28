@@ -11,7 +11,7 @@ and checked by the HTTP gateway.
 | What | Where |
 |---|---|
 | Name, tagline, contact email, registration line | `src/site.ts` |
-| Consulting / Research pages | `src/pages/consulting.md`, `src/pages/research.md` (plain Markdown) |
+| Research / Projects / Work with us pages | `src/pages/research.md`, `src/pages/projects.md`, `src/pages/work.md` (plain Markdown) |
 | Home page | `src/pages/index.astro` |
 | Contact page | `src/pages/contact.astro` (reads `src/site.ts`) |
 | Notes (blog) | add `src/content/notes/<slug>.md` with `title`, `date` (and optional `description`, `draft: true`) |
@@ -19,7 +19,7 @@ and checked by the HTTP gateway.
 | Security / cache headers | `public/_headers` |
 | Redirects | `public/_redirects` |
 
-The current copy is **draft placeholder text**. Look for `DRAFT` and `TODO` comments.
+Research-first copy since 2026-11-28: the goal is a maintenance robot that works on unfamiliar machines and translates between machines and people. Consulting and heritage are folded into Work with us (old URLs redirect).
 
 ## Live
 
