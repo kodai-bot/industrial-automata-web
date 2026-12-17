@@ -29,6 +29,14 @@ const ogImage = new URL('/logo.png', Astro.site);
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <meta name="color-scheme" content="light dark" />
     <meta name="generator" content={Astro.generator} />
+    {SITE.cfAnalyticsToken && import.meta.env.PROD && (
+      <script
+        is:inline
+        type="module"
+        src="https://static.cloudflareinsights.com/beacon.min.js"
+        data-cf-beacon={JSON.stringify({ token: SITE.cfAnalyticsToken })}
+      ></script>
+    )}
   </head>
   <body>
     <header class="site-header">

@@ -11,6 +11,9 @@ export const SITE = {
   icpAccount: '17388037a149b3303838f0ee2f961c7a78c0669bbacfe83188f9b94930416925',
   // Mainnet canister serving this site; the footer links to its public IC dashboard page.
   canisterId: 'ocf4n-cyaaa-aaaag-azdua-cai',
+  // Cloudflare Web Analytics site token (public; identifies the site, not an account secret).
+  // Empty = no analytics script on any page. The CSP in public/_headers allows Cloudflare's beacon.
+  cfAnalyticsToken: '7706256e2b994c7a8244dd942ddc34be',
   location: 'Sligo, Ireland',
 };
 
